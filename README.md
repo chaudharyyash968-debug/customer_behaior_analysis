@@ -66,3 +66,6 @@ Results
 --About 43% of orders use a discount.
 --Express shipping has a slightly higher average spend than Standard ($60.48 vs $58.46).
 --Gloves, Sandals, Boots, Hat, and Skirt are the top-rated products.
+
+
+Dashboard --- https://github.com/chaudharyyash968-debug/customer_behaior_analysis/blob/main/Dashboard.png
